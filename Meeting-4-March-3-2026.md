@@ -12,5 +12,6 @@ Reese: Database set up and help with classes when done.
 
 Ivan: Mainly make classes. 
 
+Shuo: Help with UI and classes
 ## What issues did we face?
 N/A
