@@ -13,6 +13,7 @@ Reese: Database set up and help with classes when done.
 Ivan: Mainly make classes. 
 
 Shuo: Help with UI and classes
+
 Priyansha: Start implementing admin moderation features (image browsing/removal and notification logs).
 ## What issues did we face?
 N/A
