@@ -18,7 +18,7 @@ Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 02.03.01 user stories.
 
 Eypan: Implement 01.02.01, 01.02.02, 01.02.03, 01.05.02 user stories
 
-Shuo: Implement 03.08.01,US 01.04.03, 01.05.04 , 02.02.01 user stories
+Shuo: Implement 03.08.01,US 01.04.03, 01.05.04 , 02.02.01 ,01.02.04, 01.01.04user stories
 
 Reese: Implement 03.04.01, 03.05.01, 03.01.01, 01.05.03
 
