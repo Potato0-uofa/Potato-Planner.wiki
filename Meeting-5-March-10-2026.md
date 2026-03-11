@@ -30,6 +30,8 @@ Priyansha: Implement 03.06.01, 03.07.01, US 03.02.01, US 03.03.01 .
 
 Ivan: Unsure of what to put for the Profile class so it was left blank
 
+Shuo: N/A
+
 Eypan: Toggle switch for user settings UI wouldn't render (was just a grey box)
 
 Kieran: N/A
