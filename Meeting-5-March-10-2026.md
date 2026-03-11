@@ -10,7 +10,7 @@ Kieran: Created UI pages for initial notification setup, notification list and c
 
 ## What will we do:
 
-Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 01.05.04 user stories.
+Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 02.03.01 user stories.
 
 Eypan: Implement 01.02.01, 01.02.02, 01.02.03, 01.05.02 user stories
 
