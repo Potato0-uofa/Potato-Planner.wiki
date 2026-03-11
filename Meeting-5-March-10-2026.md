@@ -10,6 +10,8 @@ Kieran: Created UI pages for initial notification setup, notification list and c
 
 Reese: Implemented the FIREBASE integration by allowing creating three classes to deal with user, event and registration db management. As well as changed the event class and main activity to slightly handle these things.
 
+Shuo: Created some classes and updated other classes 
+
 ## What will we do:
 
 Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 02.03.01 user stories.
