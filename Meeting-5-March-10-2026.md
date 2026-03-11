@@ -23,3 +23,5 @@ Kieran: Create UI for event history and content, edit UI pages to add needed fun
 Ivan: Unsure of what to put for the Profile class so it was left blank
 
 Eypan: Toggle switch for user settings UI wouldn't render (was just a grey box)
+
+Kieran: N/A
