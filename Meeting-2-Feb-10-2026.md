@@ -1,7 +1,21 @@
-Attendance: Everyone
+Attendance: Kieran, Eypan, Ivan, Priyanha, Shuo, Reese
 
-What did we do: Discuss project part 2 again, create backlog.
+## What did we do:
 
-What will we do: Discuss UI, choose user stories.
+Ivan: Discussed and planned the UI
 
-Issues: none
+Eypan: Discussed and planned the UI
+
+
+## What will we do:
+
+Ivan: Add on to the product backlog, and assist with creating CRC cards.
+
+Eypan: Help create UI design, add on to the product backlog and CRC cards.
+
+
+## Issues we faced:
+
+Ivan: N/A
+
+Eypan: N/A
