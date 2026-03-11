@@ -1,3 +1,5 @@
+Attendance: In-Person: Kieran, Eypan, Ivan    Online: Priyan, Shuo, Reese
+
 What did we do:
 
 
