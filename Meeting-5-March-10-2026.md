@@ -14,7 +14,7 @@ Shuo: Created some classes and updated other classes
 
 ## What will we do:
 
-Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 02.03.01 user stories.
+Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 01.06.02 user stories.
 
 Eypan: Implement 01.02.01, 01.02.02, 01.02.03, 01.05.02 user stories
 
