@@ -12,6 +12,8 @@ Reese: Implemented the FIREBASE integration by allowing creating three classes t
 
 Shuo: Created some classes and updated other classes 
 
+Priyansha: work on admin features.
+
 ## What will we do:
 
 Ivan: Implement the 01.01.01, 01.01.02, 01.01.03, 01.06.02 user stories.
@@ -37,3 +39,5 @@ Eypan: Toggle switch for user settings UI wouldn't render (was just a grey box)
 Kieran: N/A
 
 Reese: N/A
+
+Priyansha: N/A
