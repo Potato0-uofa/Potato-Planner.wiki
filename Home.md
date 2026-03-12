@@ -7,7 +7,7 @@
 
 # Project Part 3 Deliverables
 
-- [Addressing Feedback] (WIP)
+- [Addressing Feedback](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/AddressingFeedback)
 - [Codebase of Prototype, Code Documentation and Test Cases](https://github.com/Potato0-uofa/Potato-Planner/tree/main/Code)
 - [UML Diagram (Object-Oriented-Design)] (WIP)
 - [Product Backlog](https://github.com/orgs/Potato0-uofa/projects/1)
