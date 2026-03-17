@@ -26,7 +26,7 @@ Reese: Implement 03.04.01, 03.05.01, 03.01.01, 01.05.03
 
 Kieran: Create UI for event history and content, edit UI pages to add needed functions (buttons, text, etc.) for chosen user stories being implemented, create all missed UI mock-ups from part 2, recreate UI mockup layout and storyboard sequence with all mockups now, add clear photos (as PDFs) to the wiki and part 3 deliverables.   
 
-Priyansha: Implement 03.06.01, 03.07.01, US 03.02.01, US 03.03.01 .
+Priyansha: Implement 03.06.01, 03.07.01, US 03.02.01, US 03.03.01, Be able to create an event description, provide the ability to upload the images to event description.
 
 ## Issues we faced:
 
