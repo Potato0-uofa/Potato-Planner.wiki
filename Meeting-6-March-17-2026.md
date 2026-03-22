@@ -6,7 +6,7 @@ Ivan:  Implemented the 01.01.01, 01.01.02, 01.01.03, 01.06.02, 02.03.01 user sto
 
 Eypan: Completed chosen user stories for Project Part 3
 
-Kieran: 
+Kieran: Implemented needed UI pages as XML files, finished all needed UI mockups for the deliverables, created updated storyboard sequence, and worked on UML diagram. 
 
 Reese: 
 
@@ -16,7 +16,7 @@ Priyansha:
 
 ## What will we do:
 
-Ivan: Implement US 01.01.05 as well as help out creating how the app will differentiate between organizers, admins and entrantss.
+Ivan: Implement US 01.01.05 as well as help out creating how the app will differentiate between organizers, admins and entrants.
 
 Eypan: Implement US 02.01.04 
 
@@ -24,7 +24,7 @@ Shuo:
 
 Reese:
 
-Kieran:   
+Kieran: Create the rest of the needed UI pages (as time permits), ensure each user story functionality is able to be fulfilled on the given UI pages. 
 
 Priyansha: 
 
