@@ -4,7 +4,7 @@ Attendance: Everyone
 
 Ivan:  Implemented the 01.01.01, 01.01.02, 01.01.03, 01.06.02, 02.03.01 user stories as well as added functionality for the button navigation bars.
 
-Eypan: Completed chosen user stories for Project Part 3
+Eypan: Completed chosen user stories for Project Part 3, help created UML diagram, formatted wiki deliverables
 
 Kieran: Implemented needed UI pages as XML files, finished all needed UI mockups for the deliverables, created updated storyboard sequence, and worked on UML diagram. 
 
@@ -18,7 +18,7 @@ Priyansha:
 
 Ivan: Implement US 01.01.05 as well as help out creating how the app will differentiate between organizers, admins and entrants.
 
-Eypan: Implement US 02.01.04 
+Eypan: Help clean up UI when possible. Try and implement US 02.01.04 
 
 Shuo: 
 
