@@ -8,7 +8,7 @@ Eypan: Completed chosen user stories for Project Part 3, help created UML diagra
 
 Kieran: Implemented needed UI pages as XML files, finished all needed UI mockups for the deliverables, created updated storyboard sequence, and worked on UML diagram. 
 
-Reese: 
+Reese: Completed the user stories for Part 3, fix bugs and issues when dealing with admin privileges
 
 Shuo: 
 
@@ -22,7 +22,7 @@ Eypan: Help clean up UI when possible. Try and implement US 02.01.04
 
 Shuo: 
 
-Reese:
+Reese: Work on QR code adapation and fix the admin privilege, and make easy transitions per activity files
 
 Kieran: Create the rest of the needed UI pages (as time permits), ensure each user story functionality is able to be fulfilled on the given UI pages. 
 
@@ -38,6 +38,6 @@ Eypan: UI problems when implementing my own user stories
 
 Kieran: N/A
 
-Reese: N/A
+Reese: Everything to do with Admin privileges.
 
 Priyansha: N/A
