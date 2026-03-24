@@ -4,7 +4,7 @@ Attendance: Everyone
 
 Ivan:
 
-Eypan: Finished US 02.01.04, fixed UI bug with Event History, helped cleaned up app UI
+Eypan: Finished US 02.01.04, fixed UI bug with Event History, helped cleaned up app UI and add new user stories to product backlog
 
 Kieran: 
 
