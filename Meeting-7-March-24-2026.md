@@ -18,7 +18,7 @@ Priyansha:
 
 Ivan: 
 
-Eypan: Continue cleaning up app UI, work on selected user stories
+Eypan: Work on US 02.05.02, 01.01.04, 02.01.02, and help clean up app UI
 
 Shuo: 
 
