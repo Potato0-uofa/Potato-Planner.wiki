@@ -17,7 +17,7 @@ Shuo:fixed the user story for the poster
 
 
 
-Priyansha: 
+Priyansha: Fixed 03.07.01
 
 ## What will we do:
 
