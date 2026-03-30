@@ -10,7 +10,7 @@ Kieran: Implemented needed UI pages as XML files, finished all needed UI mockups
 
 Reese: Completed the user stories for Part 3, fix bugs and issues when dealing with admin privileges
 
-Shuo: 
+Shuo:  worked on the user stories that didn't work for the demo
 
 Priyansha: 
 
