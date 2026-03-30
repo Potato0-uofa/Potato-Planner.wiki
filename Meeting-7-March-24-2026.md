@@ -10,7 +10,12 @@ Kieran: Fixed some UI pages, added UI pages, features, and fragments for some us
 
 Reese: Fixed US 03.04.01, worked on some db integration.
 
-Shuo: 
+Shuo:fixed the user story for the poster
+
+
+
+
+
 
 Priyansha: 
 
@@ -20,7 +25,8 @@ Ivan: Work on US 01.08.01, US 01.08.02, US 02.02.03, US 02.02.02, US 02.08.01, U
 
 Eypan: Work on US 02.05.02, 01.01.04, 02.01.02, 02.04.02 and help clean up app UI
 
-Shuo: 
+Shuo:  02.05.01， 02.07.01  ，02.07.02  ，01.09.01  ，01.05.06 ， 01.04.03  ，01.04.02，01.04.01  
+
 
 Reese: Work on US 01.06.01, US 01.06.02, US 02.01.01, US 01.01.05, US 01.01.06
 
