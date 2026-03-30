@@ -18,7 +18,7 @@ Priyansha:
 
 Ivan: Work on US 01.08.01, US 01.08.02, US 02.02.03, US 02.02.02, US 02.08.01, US 02.08.02, US 02.09.01, US 01.09.01.
 
-Eypan: Work on US 02.05.02, 01.01.04, 02.01.02, and help clean up app UI
+Eypan: Work on US 02.05.02, 01.01.04, 02.01.02, 02.04.02 and help clean up app UI
 
 Shuo: 
 
