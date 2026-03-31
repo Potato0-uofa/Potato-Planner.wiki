@@ -32,7 +32,7 @@ Reese: Work on US 01.06.01, US 01.06.02, US 02.01.01, US 01.01.05, US 01.01.06
 
 Kieran: Continue working on the xml files for the rest of the UI pages. If time permits, update the storyboard sequence and start replacing UI mockups with implemented UI pages filled with appropriate data. 
 
-Priyansha:  US 02.01.03, US 02.07.01
+Priyansha:  US 02.01.03, US 02.07.01, US 03.08.01
 
 ## Issues we faced:
 
