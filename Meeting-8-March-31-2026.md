@@ -16,13 +16,13 @@ Priyansha:
 
 ## What will we do:
 
-Ivan: 
+Ivan: Implement US 02.02.02 
 
-Eypan: 
+Eypan: Implement US 01.01.06, US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.05
 
 Shuo:
 
-Reese: 
+Reese: Implement US 01.05.01, US 01.05.02, US 02.05.03, US 02.06.04
 
 Kieran: 
 
