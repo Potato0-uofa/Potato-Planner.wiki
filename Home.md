@@ -16,7 +16,7 @@
 - Sprint Planning and Reviews (Refer to Meeting Minutes)
 
 # Project Part 4 Deliverables
-- [Addressing Feedback] SOON
+- [Addressing Feedback](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/AddressingFeedbackPart4)
 - [Codebase of Prototype, Code Documentation, Javadocs Documentation and Test Cases](https://github.com/Potato0-uofa/Potato-Planner/tree/main/Code)
 - [UML Diagram (Object-Oriented-Design)] SOON
 - [Product Backlog](https://github.com/orgs/Potato0-uofa/projects/1)
