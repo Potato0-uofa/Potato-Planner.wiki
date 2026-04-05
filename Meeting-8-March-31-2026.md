@@ -24,7 +24,7 @@ Shuo:
 
 Reese: Implement US 01.05.01, US 01.05.02, US 02.05.03, US 02.06.04
 
-Kieran: Fix up UI, create homepage, update UML, Mockups, and Storyboard Sequence, Bug Testing. 
+Kieran: Fix up UI, update UML, Mockups, and Storyboard Sequence, Bug Testing. 
 
 Priyansha:  
 
