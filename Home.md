@@ -18,10 +18,10 @@
 # Project Part 4 Deliverables
 - [Addressing Feedback](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/AddressingFeedbackPart4)
 - [Codebase of Prototype, Code Documentation, Javadocs Documentation and Test Cases](https://github.com/Potato0-uofa/Potato-Planner/tree/main/Code)
-- [UML Diagram (Object-Oriented-Design)] SOON
+- [UML Diagram (Object-Oriented-Design)](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/UML%20Part%204.pdf)
 - [Product Backlog](https://github.com/orgs/Potato0-uofa/projects/1)
-- [User Interface Diagram] (https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/Mockups%20Part%204.pdf)
-- [User Interface Planning] SOON
+- [User Interface Diagram](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/Mockups%20Part%204.pdf)
+- [User Interface Planning](https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/Storyboard%20Part%204.pdf)
 - Sprint Planning and Reviews (Refer to Meeting Minutes)
 
 
