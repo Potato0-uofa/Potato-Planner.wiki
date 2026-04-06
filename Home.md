@@ -20,7 +20,7 @@
 - [Codebase of Prototype, Code Documentation, Javadocs Documentation and Test Cases](https://github.com/Potato0-uofa/Potato-Planner/tree/main/Code)
 - [UML Diagram (Object-Oriented-Design)] SOON
 - [Product Backlog](https://github.com/orgs/Potato0-uofa/projects/1)
-- [User Interface Diagram] SOON
+- [User Interface Diagram] (https://github.com/Potato0-uofa/Potato-Planner/blob/main/doc/Mockups%20Part%204.pdf)
 - [User Interface Planning] SOON
 - Sprint Planning and Reviews (Refer to Meeting Minutes)
 
