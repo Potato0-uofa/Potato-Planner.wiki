@@ -2,7 +2,7 @@ Attendance: Everyone
 
 ## What did we do:
 
-Ivan: 
+Ivan: Implemented US 01.08.01, US 01.08.02, US 02.02.03, US 02.02.02, US 02.08.01, US 02.08.02, US 03.10.01 
 
 Eypan: Finished US 02.05.02, US 01.01.04, US 02.01.02, and Us 02.04.02
 
