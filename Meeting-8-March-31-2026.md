@@ -8,7 +8,7 @@ Eypan: Finished US 02.05.02, US 01.01.04, US 02.01.02, and Us 02.04.02
 
 Kieran: Finished (potentially) all of the remaining UI pages and fragments, worked on some polish as well. 
 
-Reese: 
+Reese: QR code, added more DB methods for later use and ui update
 
 Shuo:
 
